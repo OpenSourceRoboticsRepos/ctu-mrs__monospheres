@@ -134,7 +134,8 @@ The whole run took 5 min 40 s wall time on CPU. The SphereMap update took about 
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2026/repos/ctu-mrs__monospheres
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/ctu-mrs__monospheres.git
+cd ctu-mrs__monospheres
 docker build --progress=plain -t osrr/ctu-mrs__monospheres:demo .
 docker run --rm --name osrr_monospheres -e ROS_DOMAIN_ID=129 -e DEMO_DURATION=300 \
   -v /tmp/ms_out:/out osrr/ctu-mrs__monospheres:demo
