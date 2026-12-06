@@ -4,7 +4,7 @@ year: 2026
 repo: ctu-mrs__monospheres
 url: https://github.com/ctu-mrs/monospheres
 commit: a3c2ac9
-paper: MonoSpheres: Large-Scale Monocular SLAM-Based UAV Exploration Through Perception-Coupled Mapping and Planning
+paper: "MonoSpheres: Large-Scale Monocular SLAM-Based UAV Exploration Through Perception-Coupled Mapping and Planning"
 languages: Python
 ros: ROS 2 Jazzy (MRS UAV System 2.0.0); paper version ROS 1 Noetic under tag ros1 (not in clone)
 upstream_docker: none
@@ -15,12 +15,12 @@ data: synthetic (procedural forest generated at runtime); FlightForge 0.11.2 lit
 demo: unmodified MonoSpheres node (flightforge.yaml) exploring a synthetic 90x90 m forest in closed loop with a kinematic UAV and OpenVINS-like SLAM points, 300 s, explored volume/distance/collisions
 run_command: docker build --progress=plain -t osrr/ctu-mrs__monospheres:demo . && docker run --rm --name osrr_monospheres -e ROS_DOMAIN_ID=129 -e DEMO_DURATION=300 -v /tmp/ms_out:/out osrr/ctu-mrs__monospheres:demo
 result: partial
-result_detail: synthetic closed loop, 300 s: 37 paths planned, 277.5 m flown, 482 free-space spheres, 12077 m3 explored, 0 collisions, no crashes; FlightForge sim path failed (bridge/simulator version skew), then the GPU went down
+result_detail: "synthetic closed loop, 300 s: 37 paths planned, 277.5 m flown, 482 free-space spheres, 12077 m3 explored, 0 collisions, no crashes; FlightForge sim path failed (bridge/simulator version skew), then the GPU went down"
 fixes: FlightForge from MRS public apt repo (mrs-flightforge-lite/maps-forest 0.11.2); run as non-root user (Unreal refuses root), chown only the FlightForge Saved dir; tmux session replaced by a background-process script; source ROS setup before set -u; synthetic world + goto_fcu emulation to replace FlightForge/MRS/OpenVINS on CPU
 image_size: 12.3 GB
 build_minutes: 35
 work_minutes: 150
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
